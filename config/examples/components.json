@@ -1,0 +1,14 @@
+{
+  "stdpipe": {
+    "repository": "Mazufa/stdpipe",
+    "branch": "feature/mazufa-cloud-integration",
+    "commit": "c5096abff847a2639307dd9941b070f92d003454",
+    "license": "MIT"
+  },
+  "stdweb": {
+    "repository": "Mazufa/stdweb",
+    "branch": "feature/mazufa-hybrid-integration",
+    "commit": "c011b05bdedd41d6f6abc3897f154ce87115f97e",
+    "license": "GPL-3.0"
+  }
+}
