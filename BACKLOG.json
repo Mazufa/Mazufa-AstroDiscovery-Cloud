@@ -1,0 +1,50 @@
+{
+  "P0": {
+    "status": "in_progress",
+    "tasks": [
+      "source audit",
+      "dependency licenses",
+      "local and Oracle inventory"
+    ]
+  },
+  "P1": {
+    "status": "pending",
+    "tasks": [
+      "local FITS",
+      "Oracle prototype",
+      "VPN"
+    ]
+  },
+  "P2": {
+    "status": "pending",
+    "tasks": [
+      "worker",
+      "verified transfer",
+      "retry",
+      "integration"
+    ]
+  },
+  "P3": {
+    "status": "blocked_by_P2",
+    "tasks": [
+      "AI venv",
+      "GPU test",
+      "CNN training and validation"
+    ]
+  },
+  "P4": {
+    "status": "pending",
+    "tasks": [
+      "systemd",
+      "Windows start",
+      "failure and restore tests"
+    ]
+  },
+  "P5": {
+    "status": "pending",
+    "tasks": [
+      "updated handbook",
+      "handoff"
+    ]
+  }
+}
