@@ -1,0 +1,2 @@
+# Security
+All repositories public; default branches reported unprotected. Never commit credentials or private FITS. VPN ACL, private listeners, DEBUG=False, restricted hosts, CSRF, secure cookies, least privilege. Validate paths, symlinks, size, hash and quotas. JSON not untrusted pickle. No public Redis/DB. Verify credential storage without printing tokens. Backup and restore before migrations. No public ports or production deployment without approval.

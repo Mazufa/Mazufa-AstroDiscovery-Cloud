@@ -1,0 +1,2 @@
+# Proposed architecture
+Private VPN → Nginx → Gunicorn/Django STDWeb → PostgreSQL/Redis. WSL2 worker pulls jobs and returns artifacts; no direct production DB access preferred. Reuse existing STDWeb REST API after source audit. Alternative shared Celery/DB/storage requires integration evidence. Job IDs, leases, heartbeat, retries, atomic verified SHA-256 transfers, immutable inputs and provenance. Local test DB/Redis separate. Offline worker leaves jobs queued.

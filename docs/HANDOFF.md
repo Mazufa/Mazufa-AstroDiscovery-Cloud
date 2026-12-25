@@ -1,0 +1,2 @@
+# Handoff 2026-12-25
+P0 partial: all three repos reachable with write permissions; both fork feature heads match master and handbook. Root inventories inspected. Main GPL-3.0, STDPipe MIT, STDWeb GPL-3.0. REST API documentation confirms task creation, processing and polling; implementation audit pending. No runtime tests executed. Next: source audit settings, celery_tasks, models, API and processing; collect local and Oracle inventory. No default branch changes.
