@@ -1,0 +1,2 @@
+# Installation gates
+P0 read-only inventory: git status --short --branch; git rev-parse HEAD; pip check; Django check; redis-cli ping; nvidia-smi; df -h. Existing venv ~/astronomy/venv and /mnt/d/Astronomy/{stdpipe,stdweb}. P1 local FITS smoke test before isolated Oracle installation. Verify WSGI/settings before deployment. P3 separate ~/astronomy/venv-ai only after hybrid acceptance. No automatic upgrades.
