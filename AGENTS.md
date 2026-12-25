@@ -1,0 +1,2 @@
+# Development rules
+Follow transfer handbook v1.1 chapter 11 and P0–P5. Work only on designated branches and draft PRs targeting own forks. Never merge or change main/master without approval. No secrets, private FITS, destructive operations, paid resources or public ports. Preserve local STDWeb and existing venv. Record evidence, tests and blockers; do not claim unrun tests. CNN only after P2 acceptance.
